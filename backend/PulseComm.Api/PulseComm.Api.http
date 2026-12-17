@@ -1,0 +1,11 @@
+@PulseComm.Api_HostAddress = http://localhost:5209
+
+GET {{PulseComm.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{PulseComm.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
